@@ -1,6 +1,6 @@
 # pocheon
 
-포천시 생활정보 — https://seosan-info.github.io/pocheon/
+포천시 생활정보 — https://today-local.com/pocheon/
 
 - 아이 나들이: 포천시청 출발 OSRM 차량 소요시간 ×1.03 기준 차로 2시간 안 142곳 (2026-12-15)
 - 병의원·약국: 건강보험심사평가원 「전국 병의원 및 약국 현황」 2026.9. + 카카오맵 진료시간 교차확인
